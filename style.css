@@ -1,0 +1,60 @@
+body {
+  background-color: #9CAF88;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container {
+  max-width: 500px;
+  margin: 0 auto; 
+  background:  beige;
+  padding: 20px;
+  border-radius: 20px;
+  
+}
+.iphone-img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+h1 {
+  
+  font-size: 1.5vw;
+    text-align: center;
+    
+  
+}
+
+
+h2 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 1.2vw;
+  text-align: center;
+}
+
+input { 
+  border-radius:8px;
+  display: block;
+  margin: auto;
+  
+  
+}
+
+h3 {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size: 1.2vw;
+text-align: center;
+}
+
+button {
+  background-color: #E1CBBC;
+  border-color: olive;
+  font-family:oswald;
+  margin: 10px;
+  border-radius: 10px;
+  
+ 
+}
+.jick {
+  text-align: center;
+}
